@@ -96,8 +96,8 @@ text { fill: #c9d1d9; }
 <text x="400" y="230"><tspan class="cc">. </tspan></text>
 <text x="400" y="250"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Frontend</tspan>:<tspan class="cc"> . </tspan><tspan class="value">React, Next.js, Zustand, Redux, Tailwind</tspan></text>
 <text x="400" y="270"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Backend</tspan>:<tspan class="cc"> . </tspan><tspan class="value">Node.js, Express, AWS, MongoDB, .NET Core</tspan></text>
-<text x="400" y="290"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Sports</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Trekking, Badminton, Football</tspan></text>
-<text x="400" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Other</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Chess, Gardening, Writing, AI</tspan></text>
+<text x="400" y="290"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Sports</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Football, Badminton, Cricket</tspan></text>
+<text x="400" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Other</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Trekking, Gardening, Drone Flying</tspan></text>
 <text x="400" y="350">- Contact -——————————————————————————————————————————————-—-</text>
 <text x="400" y="370"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ........................... </tspan><tspan class="value">contact@aronpereira.com</tspan></text>
 <text x="400" y="390"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">aronpereira.com</tspan></text>
