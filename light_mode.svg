@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,Menlo,monospace" width="991px" height="576px" viewBox="0 0 991 576" font-size="16px">
+<style>
+@font-face { src: local('Consolas'), local('Consolas Bold'); font-family: 'ConsolasFallback'; font-display: swap; size-adjust: 109%; }
+text, tspan { white-space: pre; }
+text { fill: #24292f; }
+.key { fill: #953800; }
+.value { fill: #0a3069; }
+.cc { fill: #c2cfde; }
+.addColor { fill: #1a7f37; }
+.delColor { fill: #cf222e; }
+</style>
+<rect width="991" height="576" fill="#f6f8fa" rx="15"/>
+<g font-size="6px">
+<text x="15" y="44.4">                                       ittt|;:;;,,...'</text>
+<text x="15" y="51.6">                                  lftkkkfftjkftjt1t1l1!,;,.!,</text>
+<text x="15" y="58.8">                              11fmHwwHwmmmkffjtttjt1ttjffmkkHwmf</text>
+<text x="15" y="66.0">                          l1fkwMHmmmkkwwmktkwHwkjfkttkfffkfmkwwfHHm</text>
+<text x="15" y="73.2">                        mw%H%Hkmffkmk%%HHwttmHmk1twHwHwlkHHfmkmffktMw1</text>
+<text x="15" y="80.4">                      Hf%HkwHM%wmmmkjffkfkfwHwmtfmmwwfmH%wwHMHHkfmkfHMwHH</text>
+<text x="15" y="87.6">                    mmkkkkkwmfkkkmwwHmjfwmjtwHHmk1mkffjtmHHwwmfHwtjfm%MmmMH</text>
+<text x="15" y="94.8">                  %%wmmmww%%HwHHkmmwmtliijkHwmmHHmjkkH%%wfmkmwfmH%HmmH%%mfHHf</text>
+<text x="15" y="102.0">                HHkttmkkffftff11fwwm%HM@@@MM%wwHmwwmmfkwMM%kjfH%M@@M%%H%%mmw%f</text>
+<text x="15" y="109.2">                Hkm%MwjttfkwHkt1ffHMHmfttj1il1iill||iiijt1|!!1mfmwmmHH%HHwM%%t</text>
+<text x="15" y="116.4">                jwll1fmwmkttfH%%%mji|:::::,`,,,,,,,`,;ii|fmmmHkfwHwH%HHwHwH%@Ht</text>
+<text x="15" y="123.6">                f|mmmwHHmfjlli!!;::,`,`,,::::,,,::::::,,:;;;`|mtfwHmjtmmmkmm%Mt</text>
+<text x="15" y="130.8">                1fm%wHf|!:,,,,,,,,``,`,,,:,,``,,:::::;:;;;::`!i1kkkjwwtfkwmHHMM</text>
+<text x="15" y="138.0">                fj%lwk!!:,,,,,,,,,,,,,,,;;;;;;;!;;;!;;;;;:::::;tkjjmt1kkkfMmk%@f</text>
+<text x="15" y="145.2">                jjMll:;;,,`,,::::,,,::,:::;;;!!!!!;;;;:;,,::::;|it1j1l1kffkkkw@%</text>
+<text x="15" y="152.4">                1f%j.;;:,::;!!!||!;::,;;!!!!;;!!!!!!;;;,,,,::,,:ltkki11lljfjmfH@</text>
+<text x="15" y="159.6">                lkHw`;!;;;;!||!!|;:::::;:::::,,:::::::::::,:,,,:;lj|1j1l11jjltw@</text>
+<text x="15" y="166.8">                tH'...,:::``,,::;::::,,,,`'''''```,::::;;;::::,,,,:!iiiililtljj@</text>
+<text x="15" y="174.0">                1M`...',,`'....'''''''.......'...',;ii1jtj|;,;:,,,:,,!|1ill|111%</text>
+<text x="15" y="181.2">                .M...:,`''............'.`,:,1fmH%HHHmktftt1ji|!::,:::,,||li|i||t</text>
+<text x="15" y="188.4">                 m..ll|!;`,,',:,`'',:`,:ltl|jwmtli:.``,;,,,`:!l|!;:::::!||i||!i1</text>
+<text x="15" y="195.6">                 f.;fkkwwHH%%wfti;;!:,:;|llli;::!;|!1li!;,'``,:;;;!:;;:;i!||i||k|`:.</text>
+<text x="15" y="202.8">                  ;i;!`'...'`;!||i|`.'``::1i:lff|..HfMH!k%%m1!,,,:;!;;;;||;!1i`,.',.</text>
+<text x="15" y="210.0">                  '!.'`|tikmwwt1j1!,`::,`,!j|jii|;;ti|!::::!;!;::,,;;;;;!ii11..`:.,,.</text>
+<text x="15" y="217.2">                  ...jw%!.|wHwtii1|:!|;:::::!il|!!;;;!!;;;;::::::,,:;;;::!111..;...1'.</text>
+<text x="15" y="224.4">                  ..|f!,!||;`!!:!!::i|!::::,`,:!|!;;:::::`''``,,,,,:;;;:,;jjl.!Hi...1.</text>
+<text x="15" y="231.6">                  ..,..;!||ii|!!;::||;;||!!;:;;!!!!|!!;::``'```````,:;;:,:i1j''`.,,.:.</text>
+<text x="15" y="238.8">                  ..`,``,,:;!!!,`;:;:,,:,;|iii|:'..',,,`'''''`'``''',;;:,|il1!''iw|.`</text>
+<text x="15" y="246.0">                  ..''`:!!!;,':|..'`.``'.`::,`.!j!,`..'.'.'......''``:|;;!ljti.wl.`.</text>
+<text x="15" y="253.2">                  ...'`````'',.......'``,!!!:;,;jj;!|,..........````:!i!||l|1k':,'`.</text>
+<text x="15" y="260.4">                  ......''.';`.|il;:|;!|:;!:;i|:`:|:;;'..``'''`,,,::|||||||l1t|``,.</text>
+<text x="15" y="267.6">                  ......'..|!`,|||;,:,:,|t%wkmftl,:il!;,'`,,`,;!!!!||l|||!!|ilw!..</text>
+<text x="15" y="274.8">                   ...'```,!,`lfwHwHj1|lHHH%kHHftkftjkj1!'`,:!!!i;!|!;|i|ii|1j!||.</text>
+<text x="15" y="282.0">                   ...',,`::`tmjtmkwf1!;;|l!!1iij11kkHHwf|`,;!!||!!;i1|lijilit;!iw</text>
+<text x="15" y="289.2">                   :.``'.`11%Hl!!,',:,:':;||11l1jlij%w%Hk|,:;;;!11!iliil1i|lik'%wwMM%%</text>
+<text x="15" y="296.4">                    :,,..jwtwk:`;illl;:!:..,.....|tlf1flf1:::;|l1|l1j1|1tii1tk`@@@@@mmHw1 f@@@@ij1;</text>
+<text x="15" y="303.6">                    i,,,.|fwHwmmj.............:,;1||!;:,!|;;|lljflj1ft1j11jltk,@@@@@mHkkkiM@@@@1jttji</text>
+<text x="15" y="310.8">                     ,;:''!j;;;kw1'!`,;.;.:,i1il;,:,,:,`;!i|!1tfjfjjjjt1j1jtmij@@@@Hmw%jki%@@@%|jjtjf</text>
+<text x="15" y="318.0">                      !|!;.:!,','.`|;!;`;,,;|li!;`,::::,,:ij1ktft1jtkfjtjjfHti@@@M%M%%m1m;M@@@ljjjttt</text>
+<text x="15" y="325.2">                      :lili;`'.'..';!!;`,!|!;:`,:;;;;:,;|ijtkfmkmfmtkwfkfkmtf@@@@%HkmH%ki1%@@tjtjtttt</text>
+<text x="15" y="332.4">                       !f1fjl|''``,1jijfjkk1ffwf|!;;!!|jtmmkmw%wkkHHmfkHmmkM@@@@@%mwHkj1tl@@j1ftttttt</text>
+<text x="15" y="339.6">                        !tmmtt:'.'`:ifHmfmHmjti,:!|;!ikkHkmmMMwt%wHwHwfmwM@MM@@@@wwk11tj1H@jffftttttt</text>
+<text x="15" y="346.8">                        1jtHHjkt|....,1i|!,,;::,::;!!tmmt%w%w%HH%%MwM%%@M%w%M@%wk1jjtj11%@ftkftjjjttt</text>
+<text x="15" y="354.0">                        ,imkHkf%k|,`|itt!!jtli1il1kkfkm@M%@@wM%@@M%M@@HmmwHMwf1jtt11tmw@%1kktfttttttt</text>
+<text x="15" y="361.2">                       twMHttHttmw|tf1mf1ftmmwmHtfmkw%@@@%M@@@@@@MM%kkkmHwfjjtfj1fwMMH%wjtfkftttttttt</text>
+<text x="15" y="368.4">                     tk%%kj1lf%wftwl1fftmHmmkMwHH%MMMM@@@@@@@MMHmfttfkkfjttttjkHM@@@@Hfjttftttttttttt</text>
+<text x="15" y="375.6">                    m%Mf11j11ljmwM%%@HM%HmH%HwM@@@@@MM@@@Mwwwj1l1tttfftjjftmHMM%%%kt1jttftffftttttttt</text>
+<text x="15" y="382.8">                  %H%fj1tttffttff%M;1mH%@@@f1jHjffkkkwwmkkmmmmmmkfjjtjtkwHM%wmftjjjtttttttttttttttttt</text>
+<text x="15" y="390.0">                %MwkttffttjttttffM@m.!,:,ll!wM1jttfftttttffffffjjtfmwmwmktffw%%%HmwHHHHHwHwwmfttttttf</text>
+<text x="15" y="397.2">              kwwftttjj1111jjjj1f@m%`:;;:,,k@tlfHkkfffttttttj1mwkkfttkH%%M%%wwwwwf1mtttmmw%MMMMM%mttt</text>
+<text x="15" y="404.4">            mwi!jfkkkmkmmmwwmkf11@@%!,:;:'l@@itwkkkfkffftfttj1HMfkmw@%@mwwMHwwHktjkffffttttjtfkmHM@@%</text>
+<text x="15" y="411.6">         %%ki1kmwmftfttjjj1tHjjttM@@1:::`.%@m1fwmkkkkfffkkkktjHmwmHHHtH%M@%wwHmjttfttttttttttttfttjkw</text>
+<text x="15" y="418.8">    HHHMkftkwwmmmkkkkffjjjj1jmwmtf@@f;!;,:@@jjHkfkkmmwwmkffkktMwmM@wiwm@@HmmkftftttktttffttfffkfkmHww</text>
+<text x="15" y="426.0">   w%%f1tkfkjtwHHHwHHH%HHwwmkftfMM@Mm;!!`j%%lmmkkkwH%wkfftfkkjMM@M%|wHHMwfkkfkkfffftwmmkkkmmwmmHHwmmw</text>
+<text x="15" y="433.2">     mwHHfjljttfftkmktjjjjtfffm%m%@@%i!;'%HffHkkmw%Hwkfffkkkkt@@w%jjf%@wfkkkkmmmmwwwHwwwwwwwwmwmmmmkm</text>
+<text x="15" y="440.4">         ljmwwf1itkfffmHHmktjtjtmM@@@j!,tHHjMfkwH%wmkftkkkkftw@@MMmH%MH%kmwwwwHwwwwwmmmmwmmmkkmmkkmmk</text>
+<text x="15" y="447.6">          :!l|1fwHmfttjfkmmwwwwmk%@@@m!l%HjMmfm%%mmkffkkkfffj@@@@kmmmwwwwHmmwwmmmmmmkkmkkkkkkkmmmmmmm</text>
+<text x="15" y="454.8">        jmtli|!|iiijmwwkfkmffftH@@@@@MlMM1HHfkHHwkffffftfffkj@@@MmmwwHHwmkkmkkkkkkkkkkkkkkkkkkmmmmmmm</text>
+<text x="15" y="462.0">      jwmjl|||l11||l|!|i|ffkkmkww@@@@j%@kk@mkwwmmkfffffffkfmk%%@HwHHHHkkkkkkkfkkkkkkkkkkkkkkmmmmmmmmm</text>
+<text x="15" y="469.2">     wmtj1|!i1li||lllli|!;ii;itkftfwkm%%jwmkmmmkkkkkmkkkkkkkkkkmkkmmkfffkkfffffkfkkkkkkkkmkmmkkkkkmmm</text>
+<text x="15" y="476.4">   wwt1jj!!illi|!1llli|||i||:!1kt1``%tMw1wtkkkkkkkkfkmmkkmkkkkkkfkkkfffkfkfkkfffkfkkkkkkkmkkkkkkkkmkk</text>
+<text x="15" y="483.6"> tmfjjjjl!illi|!i1llli|||i||;:jffj,:mlMmjmjffffttfkkkkfffffffffffffffffffffffkffkffkkkkfkmkkkkkkkkkff</text>
+<text x="15" y="490.8">fktjjjjl!|iii|!|l1lliiiiiiii;`fmtj:.l:@fjmjffffmmmkffttftfkffffftfffffffffffffkfkkfkkkkkkkkkkkkfkkfkk</text>
+<text x="15" y="498.0">jjjjj11|||ii||i1llliiiiiiiil;'mmf1,:t.%ftfjfkmmmfftttttffffffttffffffffffffffffffkfffkkkfffkffkfffkkf</text>
+<text x="15" y="505.2">jtjjj1iiiii||illllliiiiliil1;'wwkii,j,%tf1kwwmkftttttfffffftttfffffffffffkffkfffffffkkfkfffkkkkkkkkft</text>
+<text x="15" y="512.4">jtjj1l|ii|||i1lllllliilllilj;'Hwk||mm|%|klHmkkfftjtffkkfftjttffffffffffffffffffffkfkffffffkkkkkkfftjt</text>
+<text x="15" y="519.6">jjj11||i|||l1liiilllillllilj|'HwtiiHjHti1kwkktjjjtkfffftttjtfffffffffffffffffffffkkfffttffkkkkkfftttf</text>
+<text x="15" y="526.8">jjj1|ii|||1lliiillllll1l1l1j|'%wt;%ltw;kiwmfj11tkkkkffftjjjffffffftffffffffffkkkfffffftffkkkkffftjjff</text>
+<text x="15" y="534.0">ttl|ili!|lliiiillllll1111llti'%m!wtl%|t1wm1l1jtkkkfftttj1ttfffffftffffffffffkfkkfftfttffkkkkffttjjtff</text>
+<text x="15" y="541.2">1;|lli||11ii|iill1lll111j1lfl'%|tHm%t1ftfl1ltkkkffttjj11tfffkffttttffffkkffffkfffftttfkkkkkfftjjjtfff</text>
+<text x="15" y="548.4">il1liiil1l|||iilllll111jjj1fi,1lHw%H|k1j1llfkkfftttjj1lffffkfffttttfffkffffffffftttttfkkkkffft11jftff</text>
+<text x="15" y="555.6">|llllll1ll|||iillll111jjjjtfi!;wk%w|f1j1ijmkffttttj1llfkkkfffftttffkkkfkffkkkftttjjtfkkkkktt1lljfffff</text>
+</g>
+<text x="400" y="30">aron@pereira -———————————————————————————————————————————-—-</text>
+<text x="400" y="50"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">macOS 26, iOS 26, Android 16</tspan></text>
+<text x="400" y="70"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc" id="age_data_dots"> ..................... </tspan><tspan class="value" id="age_data">27 years, 10 months, 10 days</tspan></text>
+<text x="400" y="90"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> ............................................. </tspan><tspan class="value">StockX</tspan></text>
+<text x="400" y="110"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> ................................ </tspan><tspan class="value">Frontend Engineer</tspan></text>
+<text x="400" y="130"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> ....................... </tspan><tspan class="value">VSCode, Sublime Text, Jupyter</tspan></text>
+<text x="400" y="150"><tspan class="cc">. </tspan></text>
+<text x="400" y="170"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">TypeScript, JavaScript, Python</tspan></text>
+<text x="400" y="190"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">HTML, CSS, JSON, Markdown, YAML</tspan></text>
+<text x="400" y="210"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">English, Hindi, Marathi</tspan></text>
+<text x="400" y="230"><tspan class="cc">. </tspan></text>
+<text x="400" y="250"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Frontend</tspan>:<tspan class="cc"> ...... </tspan><tspan class="value">React, Redux, Tailwind, Material UI</tspan></text>
+<text x="400" y="270"><tspan class="cc">. </tspan><tspan class="key">Stack</tspan>.<tspan class="key">Backend</tspan>:<tspan class="cc"> .... </tspan><tspan class="value">Node.js, Express, .NET, MongoDB, Redis</tspan></text>
+<text x="400" y="290"><tspan class="cc">. </tspan></text>
+<text x="400" y="310"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Sports</tspan>:<tspan class="cc"> ............ </tspan><tspan class="value">Trekking, Badminton, Football</tspan></text>
+<text x="400" y="330"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>.<tspan class="key">Other</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">Chess, Gardening, Writing, AI</tspan></text>
+<text x="400" y="370">- Contact -——————————————————————————————————————————————-—-</text>
+<text x="400" y="390"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> ......................... </tspan><tspan class="value">aronpereira1999@gmail.com</tspan></text>
+<text x="400" y="410"><tspan class="cc">. </tspan><tspan class="key">Website</tspan>:<tspan class="cc"> ................................. </tspan><tspan class="value">aronpereira.com</tspan></text>
+<text x="400" y="430"><tspan class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">aron-pereira</tspan></text>
+<text x="400" y="450"><tspan class="cc">. </tspan><tspan class="key">Twitter</tspan>:<tspan class="cc"> ................................... </tspan><tspan class="value">AronPereira99</tspan></text>
+<text x="400" y="490">- GitHub Stats -—————————————————————————————————————————-—-</text>
+<text x="400" y="510"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc" id="repo_data_dots"> .... </tspan><tspan class="value" id="repo_data">42</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">87</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc" id="star_data_dots"> ............ </tspan><tspan class="value" id="star_data">128</tspan></text>
+<text x="400" y="530"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc" id="commit_data_dots"> ................. </tspan><tspan class="value" id="commit_data">3,214</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc" id="follower_data_dots"> ......... </tspan><tspan class="value" id="follower_data">56</tspan></text>
+<text x="400" y="550"><tspan class="cc">. </tspan><tspan class="key">Lines of Code on GitHub</tspan>:<tspan class="cc" id="loc_data_dots"> . </tspan><tspan class="value" id="loc_data">312,450</tspan> ( <tspan class="addColor" id="loc_add">398,120</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">85,670</tspan><tspan class="delColor">--</tspan> )</text>
+</svg>
